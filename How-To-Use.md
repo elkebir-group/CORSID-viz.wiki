@@ -8,9 +8,9 @@
 
 At the welcome page, the user has the option to choose the sample, genus, and subgenus. To explore the chosen sample, genus, and subgenus, the user has the option to view the CORSID viz or the CORSID-A viz. The functionality within both options is the same. 
 
-Once redirected to the next page, the user has the ability to view the ID, core sequence, position, TRS-L, coverage, score, and minimum score by toggling on the arrows or changing the page it is currently on in the bottom right corner. The user also has the ability to choose which plot they want to see in depth and furthermore compare it to another plot. Once the user clicks the "add" button, a popup will appear on the screen and the plot that was just added will be highlighted and appear at the top of the screen directly below the index card. 
+Once redirected to the next page, the user has the ability to view the ID, core sequence, position, TRS-L, coverage, score, and minimum score by toggling on the arrows or changing the page it is currently on in the bottom right corner. The user also has the ability to choose which plot they want to see in depth and furthermore compare it to another plot. Once the user clicks the `Add` button, a popup will appear on the screen and the plot that was just added will be highlighted and appear at the top of the screen directly below the index card. 
 
-Within the added plot, the user has the ability to view the ORF, score, core start, core end, core length, ORF start, ORF end, and ORF length. On the left side there is also a checkbox. The user can check which parts of the sequence they want to export to FASTA format and download. They also have the ability to rename the ORF if they choose to do so. At the top right corner of the card, the user has the ability to move the plot based on where they want to place it on the screen or delete the plot completely. 
+Within the added plot, the user has the ability to view the ORF, score, core start, core end, core length, ORF start, ORF end, and ORF length. At the top right corner of the plot card, the user has the ability to move the plot based on where they want to place it on the screen or delete the plot completely. 
 
 ## Compare solutions
 
