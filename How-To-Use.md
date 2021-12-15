@@ -13,7 +13,7 @@ Once redirected to the next page, the user has the ability to view the ID, core 
 Within the added plot, the user has the ability to view the ORF, score, core start, core end, core length, ORF start, ORF end, and ORF length. At the top right corner of the plot card, the user has the ability to move the plot based on where they want to place it on the screen or delete the plot completely. 
 
 ## Compare solutions
-The user can compare two plots by using the `Compare` feature. In order to use this feature, add a plot to the page. Now click on the `Compare` button in order to see a new card appear at the top of the screen. This highlighted card is the Comparison card.
+The user can compare two plots by using the Compare feature. In order to use this feature, add a plot to the page. Now click on the `Compare` button in order to see a new card appear at the top of the screen. This highlighted card is the Comparison card.
 
 ## Export solutions
 When users have found the desired solutions for a specific sample, they can click the corresponding `add` button in the Plot column in the summary table. Then a solution card will pop up right below the comparison card. On the solution card's table, each row corresponds to an ORF. The first column is a column of checkboxes. By clicking the checkboxes, users can select the desired ORFs. Also, by clicking the check box at the head of this column after `All`, users can select all the ORFs. After deciding which ORFs to download, users can click on the `Download FASTA` button on the left. A FASTA file named by the sample containing the sequences of the selected ORFs will be downloaded automatically. Users can use these sequences to do BLAST or other later use. 
