@@ -8,6 +8,4 @@
 
 ## Compare solutions
 
-editing here
-
 ## Export solutions
